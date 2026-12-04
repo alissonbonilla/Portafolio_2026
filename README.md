@@ -2,7 +2,7 @@
 
 Mi portafolio digital profesional para **The Fifth Star** (Seniors 2026, Programa ¡Supérate!).
 
-**Sitio en vivo:** https://alissonbonilla.github.io
+**Sitio en vivo:** https://alissonbonilla.github.io/Portafolio_2026/
 
 ## Secciones
 
@@ -14,6 +14,16 @@ Inicio · Sobre mí · Mi camino en ¡Supérate! · Habilidades · Certificacion
 - CSS3
 - JavaScript
 - GitHub Pages
+
+## Publicación
+
+GitHub Pages está configurado para publicar la carpeta raíz de la rama `main`. Cada cambio que se suba a esa rama se desplegará automáticamente. El archivo de entrada debe conservar el nombre `index.html` (en minúsculas).
+
+Para publicar cambios:
+
+1. Guarda y confirma los cambios en Git.
+2. Sube la rama `main` a GitHub.
+3. Revisa el progreso en **Settings → Pages** del repositorio. Cuando el despliegue termine, visita el enlace de arriba.
 
 ## Uso de IA
 

@@ -7,7 +7,7 @@
   <title>Alisson Bonilla | Portafolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
@@ -35,7 +35,7 @@
     <!-- ================= 1. INICIO ================= -->
     <section id="home">
       <div class="contenedor home">
-        <img class="foto" src="img/profile.jpg" alt="Foto de Alisson Bonilla" width="180" height="180">
+        <div class="foto" role="img" aria-label="Iniciales de Alisson Bonilla">AB</div>
         <div>
           <p class="estrellas" aria-label="Cinco estrellas">★ ★ ★ ★ ★</p>
           <p class="etiqueta">The Fifth Star · Seniors 2026</p>
@@ -137,7 +137,7 @@
         <h2>Certificaciones</h2>
         <div class="rejilla">
           <article class="card cert">
-            <img class="insignia-img" src="img/certifications/excel-expert.png" alt="Insignia Microsoft Office Specialist Excel Expert" width="76" height="76">
+            <div class="insignia" role="img" aria-label="Microsoft Office Specialist Excel Expert">Excel<br>Expert</div>
             <div>
               <h3>Microsoft Office Specialist: Excel Expert (Microsoft 365 Apps)</h3>
               <p class="entidad">Microsoft · mayo de 2026</p>
@@ -145,7 +145,7 @@
             </div>
           </article>
           <article class="card cert">
-            <img class="insignia-img" src="img/certifications/excel-associate.png" alt="Insignia Microsoft Office Specialist Excel Associate" width="76" height="76">
+            <div class="insignia" role="img" aria-label="Microsoft Office Specialist Excel Associate">Excel<br>Associate</div>
             <div>
               <h3>Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)</h3>
               <p class="entidad">Microsoft · vigente hasta octubre de 2030</p>
@@ -204,7 +204,7 @@
         <h2>Proyectos web</h2>
         <div class="rejilla">
           <article class="card">
-            <img class="captura" src="img/projects/doppy-inicio.png" alt="Página de inicio de Doppy, con el título «Your pet's best care» y una vista del panel de una clínica veterinaria">
+            <div class="captura vacia" role="img" aria-label="Vista previa del proyecto Doppy">Vista previa no disponible</div>
             <p class="tipo">Plataforma web · Expo Tech</p>
             <h3>Doppy</h3>
             <p><strong>Problema:</strong> el historial médico, las vacunas y las citas de las mascotas suelen estar en papel o repartidos en varios lugares, y a las clínicas y a los dueños les cuesta darles seguimiento.</p>
@@ -292,6 +292,6 @@
     <p class="lema">Del aprendizaje a la excelencia profesional.</p>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="Main.js"></script>
 </body>
 </html>
