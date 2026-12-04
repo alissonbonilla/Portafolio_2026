@@ -111,9 +111,7 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 24px; }
 .home { display: grid; grid-template-columns: 180px 1fr; gap: 40px; align-items: center; }
 .foto {
   width: 180px; aspect-ratio: 1; border-radius: 50%;
-  display: grid; place-items: center;
-  background: var(--principal); color: var(--fondo);
-  font-family: var(--titulos); font-size: 3.4rem; font-weight: 800;
+  display: block;
   border: 6px solid var(--superficie); box-shadow: 0 0 0 2px var(--brillo);
   object-fit: cover;
 }

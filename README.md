@@ -25,6 +25,10 @@ Para publicar cambios:
 2. Sube la rama `main` a GitHub.
 3. Revisa el progreso en **Settings → Pages** del repositorio. Cuando el despliegue termine, visita el enlace de arriba.
 
+## Imágenes
+
+Las imágenes del sitio están en `images/`: `profile.jpg` (foto de perfil), `doppy-inicio.png` (captura de Doppy), `excel-expert.png` y `excel-associate.png` (insignias). Enlázalas con rutas relativas, por ejemplo `images/profile.jpg`. GitHub Pages distingue mayúsculas de minúsculas, así que las rutas deben coincidir exactamente con los nombres de archivo.
+
 ## Uso de IA
 
 Este portafolio se armó a partir de la plantilla de The Fifth Star con ayuda de una herramienta de IA (Claude, de Anthropic). Yo le entregué mi información (currículum, perfil de LinkedIn y el código de mi proyecto Doppy) y la IA redactó y organizó el contenido en la página. Yo revisé que todo fuera correcto y lo ajusté.
