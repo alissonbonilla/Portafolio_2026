@@ -27,7 +27,7 @@ Para publicar cambios:
 
 ## Imágenes
 
-Las imágenes del sitio están en `images/`: `profile.jpg` (foto de perfil), `doppy-inicio.png` (captura de Doppy), `excel-expert.png` y `excel-associate.png` (insignias). Enlázalas con rutas relativas, por ejemplo `images/profile.jpg`. GitHub Pages distingue mayúsculas de minúsculas, así que las rutas deben coincidir exactamente con los nombres de archivo.
+Los recursos del sitio están en `images/`: `profile.jpg` (foto de perfil), `doppy-inicio.png` (captura de Doppy), `excel-expert.png` y `excel-associate.png` (insignias), y el PDF del currículum. Enlázalos con rutas relativas, por ejemplo `images/profile.jpg`. GitHub Pages distingue mayúsculas de minúsculas, así que las rutas deben coincidir exactamente con los nombres de archivo.
 
 ## Uso de IA
 
